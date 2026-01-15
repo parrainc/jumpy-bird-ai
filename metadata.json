@@ -1,0 +1,5 @@
+{
+  "name": "Jumpy Bird",
+  "description": "A cross-platform Flappy Bird clone built with React, Tailwind, and Gemini API for dynamic post-game commentary.",
+  "requestFramePermissions": []
+}
